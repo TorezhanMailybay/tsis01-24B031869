@@ -1,1 +1,41 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch language between Kazakh, Russian and English on every main page",high,1
+FR-02,FR,,"Switching language also updates the html lang attribute to kk, ru or en",high,1
+FR-03,FR,,Home page shows a short introduction of the author (intro section),high,1
+FR-04,FR,,"Education section presents KBTU, the major and the previous high school",high,1
+FR-05,FR,,Subjects section lists completed subjects or a selected learning portfolio with accurate descriptions,medium,1
+FR-06,FR,,"Activities section presents hobbies, achievements and extracurricular activities",medium,1
+FR-07,FR,,Projects section shows projects or evidence of skills with links only when safe to publish,medium,1
+FR-08,FR,,Plans section describes future study or career plans,medium,1
+FR-09,FR,,Contact section offers a contact or professional link that does not expose a phone number or home address,high,1
+FR-10,FR,,Privacy section states what personal data is published and what is deliberately omitted,high,1
+FR-11,FR,,Visitor can move between all sections through accessible navigation,high,1
+FR-12,FR,,The site remembers the last selected language between visits,low,2
+FR-13,FR,,Subtle animations improve the experience and are disabled when the visitor prefers reduced motion,low,2
+NFR-01,NFR,,Responsiveness: layout works on a 375 px wide screen without horizontal scrolling,high,1
+NFR-02,NFR,,"Accessibility: every image has alt text, pages use semantic landmarks, controls are keyboard operable and text contrast is sufficient",high,1
+NFR-03,NFR,,"Privacy: the site and repository never contain phone number, home address, grades, documents or private photos",high,1
+NFR-04,NFR,,Security: all pages and assets are served over HTTPS and the repository contains no secrets or credentials,high,1
+NFR-05,NFR,,Performance: the home page loads in under 3 seconds on a typical mobile connection and total page weight stays under 1.5 MB,medium,2
+NFR-06,NFR,,"Maintainability: translatable content is kept separate from markup and styles, and README and AGENTS describe commands and conventions",medium,1
+NFR-07,NFR,,Usability: the language selector is visible without scrolling and switching language keeps the visitor at the same section,medium,1
+NFR-08,NFR,,"Compatibility: the site works in current Chrome, Firefox and Edge on desktop and in Chrome on Android",medium,2
+US-01,US,FR-01,As a visitor I want to read the site in Russian so that I understand all content,high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh so that I can use my native language,high,1
+US-03,US,FR-01,As an international visitor I want to read the site in English so that I can understand the author's profile,high,1
+US-04,US,FR-04,"As a teacher or recruiter I want to see the author's university, major and high school so that I can understand the background",high,1
+US-05,US,FR-11,As a mobile visitor I want to navigate all sections on a small screen so that I can read everything comfortably,high,1
+US-06,US,FR-09,As a visitor I want a safe way to contact the author so that I can reach out without seeing private data,high,1
+US-07,US,FR-07,As a visitor I want to see the author's projects so that I can judge practical skills,medium,1
+US-08,US,FR-10,As a visitor I want to read a privacy statement so that I know how personal data is handled,medium,1
+US-09,US,FR-12,As a returning visitor I want my language choice remembered so that I do not have to select it again,low,2
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all visible text is Russian",high,1
+AC-02,AC,US-01,"Given the home page, When I select RU, Then the html lang attribute is ru",high,1
+AC-03,AC,US-02,"Given the home page, When I select KK, Then all visible text is Kazakh and Kazakh letters are displayed correctly",high,1
+AC-04,AC,US-03,"Given the home page, When I select EN, Then all visible text is English and the html lang attribute is en",high,1
+AC-05,AC,US-04,"Given the education section, When I open it in any language, Then it shows KBTU, the major and the previous high school",high,1
+AC-06,AC,US-05,"Given a 375 px wide screen, When I open every section through the menu, Then all sections are reachable and the page has no horizontal scrolling",high,1
+AC-07,AC,US-06,"Given the contact section, When I read it, Then it provides a working contact link and shows no phone number or home address",high,1
+AC-08,AC,US-07,"Given the projects section, When I click a project link, Then it opens over HTTPS and is not broken",medium,1
+AC-09,AC,US-08,"Given the privacy section, When I open it in each language, Then it lists the published data and the omitted data",medium,1
+AC-10,AC,US-09,"Given I selected EN and reloaded the site, When the page opens, Then the language is still English",low,2
