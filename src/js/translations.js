@@ -47,7 +47,7 @@ const translations = {
     contact_h: "Contact",
     contact_text: "The best way to reach me is by email or on GitHub.",
     privacy_h: "Privacy",
-    privacy_text: "This site publishes only information I chose to share: my name, university, school, interests, achievement, study plans and a contact email. I do not publish my phone number, home address, grades, documents or private photos. The site has no accounts, forms or analytics, and it does not store data about visitors.",
+    privacy_text: "This site publishes only information I chose to share: my name, university, school, interests, achievement, study plans and a contact email. I do not publish my phone number, home address, grades, documents or private photos. The site has no accounts, forms or analytics, and it does not collect data about visitors. Your language choice is remembered only in your own browser.",
     footer: "© 2026 Torezhan Mailybay"
   },
   ru: {
@@ -98,7 +98,7 @@ const translations = {
     contact_h: "Контакты",
     contact_text: "Лучше всего связаться со мной по email или через GitHub.",
     privacy_h: "Конфиденциальность",
-    privacy_text: "На сайте опубликована только та информация, которой я решил поделиться: имя, университет, школа, интересы, достижение, планы на обучение и контактный email. Я не публикую номер телефона, домашний адрес, оценки, документы и личные фото. На сайте нет аккаунтов, форм и аналитики, и он не хранит данные посетителей.",
+    privacy_text: "На сайте опубликована только та информация, которой я решил поделиться: имя, университет, школа, интересы, достижение, планы на обучение и контактный email. Я не публикую номер телефона, домашний адрес, оценки, документы и личные фото. На сайте нет аккаунтов, форм и аналитики, и он не собирает данные посетителей. Выбранный язык запоминается только в вашем браузере.",
     footer: "© 2026 Торежан Майлыбай"
   },
   kk: {
@@ -149,7 +149,7 @@ const translations = {
     contact_h: "Байланыс",
     contact_text: "Маған электрондық пошта немесе GitHub арқылы хабарласқан дұрыс.",
     privacy_h: "Құпиялылық",
-    privacy_text: "Сайтта тек өзім бөлісуді шешкен ақпарат жарияланған: аты-жөнім, университет, мектеп, қызығушылықтар, жетістік, оқу жоспарлары және байланыс электрондық поштасы. Телефон нөмірін, үй мекенжайын, бағаларды, құжаттарды және жеке фотоларды жарияламаймын. Сайтта аккаунттар, формалар және аналитика жоқ, ол қонақтар туралы деректерді сақтамайды.",
+    privacy_text: "Сайтта тек өзім бөлісуді шешкен ақпарат жарияланған: аты-жөнім, университет, мектеп, қызығушылықтар, жетістік, оқу жоспарлары және байланыс электрондық поштасы. Телефон нөмірін, үй мекенжайын, бағаларды, құжаттарды және жеке фотоларды жарияламаймын. Сайтта аккаунттар, формалар және аналитика жоқ, ол қонақтар туралы деректерді жинамайды. Таңдалған тіл тек сіздің браузеріңізде сақталады.",
     footer: "© 2026 Торежан Майлыбай"
   }
 };

@@ -306,3 +306,21 @@ section > p {
     display: flex;
   }
 }
+
+/* Iteration 2: subtle motion, only for visitors who do not prefer reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .lang-switch button,
+  .menu-button,
+  .nav-list a,
+  .card {
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-2px);
+  }
+}

@@ -2,11 +2,29 @@
   "use strict";
 
   var DEFAULT_LANG = "en";
+  var STORAGE_KEY = "preferredLang";
   var langButtons = document.querySelectorAll("[data-lang]");
   var i18nElements = document.querySelectorAll("[data-i18n]");
   var ariaElements = document.querySelectorAll("[data-i18n-aria]");
   var menuButton = document.querySelector(".menu-button");
   var navList = document.getElementById("section-list");
+
+  function readSavedLanguage() {
+    try {
+      var saved = window.localStorage.getItem(STORAGE_KEY);
+      return saved && Object.prototype.hasOwnProperty.call(translations, saved) ? saved : null;
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function saveLanguage(lang) {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, lang);
+    } catch (error) {
+      /* storage can be blocked; the language still changes for this visit */
+    }
+  }
 
   function applyLanguage(lang) {
     var dict = translations[lang];
@@ -38,11 +56,13 @@
 
   langButtons.forEach(function (button) {
     button.addEventListener("click", function () {
-      applyLanguage(button.getAttribute("data-lang"));
+      var lang = button.getAttribute("data-lang");
+      applyLanguage(lang);
+      saveLanguage(lang);
     });
   });
 
-  applyLanguage(DEFAULT_LANG);
+  applyLanguage(readSavedLanguage() || DEFAULT_LANG);
 
   if (menuButton && navList) {
     menuButton.addEventListener("click", function () {
