@@ -44,6 +44,7 @@ libraries, so no external licenses apply. If this changes, every item is added t
 | Home address | omitted | Private identifier |
 | Grades, transcripts, certificates, documents | omitted | Forbidden by the assignment; also private |
 | Private photographs, own photo | omitted | No photographs are published |
+| Language choice (kk/ru/en) | stays on the visitor's device | Saved in the visitor's own browser (localStorage) so the site opens in the chosen language; it is never sent anywhere and is stated in the privacy section |
 | Passwords, tokens, hosting and FTP credentials | omitted | Never stored in the repository or its history |
 | Other people (teachers, friends, teammates) | omitted | No names or photos of other people are published |
 
