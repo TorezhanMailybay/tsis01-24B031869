@@ -1,2 +1,2 @@
-Repository: https://github.com/
+Repository: https://github.com/TorezhanMailybay/tsis01-24B031869
 Vibe platform project: https://
