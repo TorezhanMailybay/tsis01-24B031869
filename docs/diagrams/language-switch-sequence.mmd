@@ -1,0 +1,17 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant M as main.js
+    participant T as translations.js
+    participant S as localStorage
+    V->>B: Open https://24b031869.freedev.app
+    B->>M: Load index.html, styles.css, translations.js, main.js
+    M->>S: Read preferredLang (may fail or be empty)
+    S-->>M: kk, ru, en or nothing
+    M->>T: Get dictionary (saved language or default en)
+    M->>B: Set html lang, title, meta description, all data-i18n texts, aria-labels, aria-pressed
+    V->>B: Click button KK, RU or EN
+    B->>M: click event
+    M->>T: Get dictionary for the chosen language
+    M->>B: Update the whole page without reload
+    M->>S: Save preferredLang (errors ignored)

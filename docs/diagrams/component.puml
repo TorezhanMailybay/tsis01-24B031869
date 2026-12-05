@@ -1,0 +1,25 @@
+@startuml
+title Components of the personal website
+skinparam componentStyle rectangle
+
+actor Visitor
+node "Visitor browser" {
+  component "index.html\n(semantic markup, data-section blocks,\ndata-testid language buttons)" as HTML
+  component "css/styles.css\n(layout, theme, responsive rules,\nreduced-motion rules)" as CSS
+  component "js/translations.js\n(text for kk, ru, en)" as TR
+  component "js/main.js\n(language switching, menu, saved language)" as MAIN
+  database "localStorage\n(preferredLang only)" as LS
+}
+cloud "InfinityFree hosting\n(htdocs, HTTPS)" as HOST
+cloud "GitHub\n(public repository, tag v1.0)" as GH
+
+Visitor --> HTML : uses
+HTML --> CSS : links
+HTML --> TR : loads
+HTML --> MAIN : loads
+MAIN --> TR : reads dictionaries
+MAIN --> HTML : updates texts and lang
+MAIN ..> LS : saves and reads language
+HOST --> HTML : serves static files
+GH ..> HOST : release files uploaded manually
+@enduml

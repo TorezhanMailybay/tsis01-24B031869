@@ -1,0 +1,30 @@
+@startsalt
+title Desktop wireframe (single page, 1280 px)
+{+
+  ~~~~ sound-wave decoration ~~~~
+  { [ KK ] | [ RU ] | [ EN ] }
+  <b>Torezhan Mailybay
+  Information Systems student at KBTU
+  ==
+  { [About] | [Education] | [Subjects] | [Interests] | [Projects] | [Plans] | [Contact] | [Privacy] }
+  ==
+  <b>About
+  Short introduction text
+  ==
+  <b>Education
+  { KBTU, Information Systems | Lyceum No. 146 }
+  ==
+  <b>Selected learning portfolio
+  { [Subject 1] | [Subject 2] | [Subject 3] }
+  { [Subject 4] | [Subject 5] | [Subject 6] }
+  ==
+  <b>Interests and achievements
+  ==
+  <b>Projects
+  [This website - GitHub]
+  ==
+  <b>Plans  |  <b>Contact  |  <b>Privacy
+  ==
+  Footer
+}
+@endsalt

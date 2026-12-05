@@ -1,0 +1,27 @@
+@startsalt
+title Mobile wireframe (375 px)
+{+
+  ~~ sound-wave ~~
+  { [KK] | [RU] | [EN] }
+  <b>Torezhan Mailybay
+  Information Systems student at KBTU
+  [ Menu ]
+  ..
+  { [About] | [Education] | ... }   (shown after Menu is pressed)
+  ==
+  <b>About
+  Text in one column
+  ==
+  <b>Education
+  ==
+  <b>Subjects
+  [Subject card]
+  [Subject card]
+  ==
+  <b>Interests and achievements
+  ==
+  <b>Projects, Plans, Contact, Privacy
+  ==
+  Footer
+}
+@endsalt
