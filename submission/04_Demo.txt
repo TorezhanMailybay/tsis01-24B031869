@@ -1,4 +1,4 @@
 URL: https://24b031869.freedev.app
 Commit: v1.0
 Test credentials: not required
-Known limitations:
+Known limitations: The free InfinityFree host adds a ?i=N parameter to the page address after its browser check. Kazakh and Russian text needs JavaScript (English default text without it). Tested in Chrome and Yandex Browser on desktop only. Free shared subdomain; speed, host notices and DNS delays are controlled by the host.

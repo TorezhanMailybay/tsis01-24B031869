@@ -13,5 +13,10 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "The free InfinityFree host adds a ?i=N parameter to the page address after its browser check",
+    "Kazakh and Russian text needs JavaScript; without it the English default text is shown",
+    "Tested in Chrome and Yandex Browser on desktop only; Firefox, Safari and phones were not tested",
+    "Free shared subdomain: speed, host notices and DNS delays are controlled by the host"
+  ]
 }
