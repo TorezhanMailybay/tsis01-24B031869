@@ -1,10 +1,11 @@
-# Reflection (400-600 words)
+# Reflection
 
-## From first prompt to launch
+I started this project from the course template and the submission guide, not from code. Before generating anything I wrote a requirements baseline: 13 functional and 8 non-functional requirements, 9 user stories and 10 acceptance criteria in two iterations. I also classified every personal detail as public, private or omitted, so I decided in advance what the site would never show: phone number, home address, grades, documents and private photos.
 
-## What I verified
+The first prompt to Bolt.new was long on purpose. It contained the file structure, the technical limits (plain HTML, CSS and JavaScript, no frameworks, no external assets), the markers needed by the automated checks and all texts in Kazakh, Russian and English. Bolt returned four static files in one step, and the result was close to what I asked for. It was still not ready to submit. A review of the files found a remote image from bolt.new in the page metadata, a changed Kazakh word, screen-reader labels that stayed in English, and a smooth-scroll rule that did not match my plan for the first iteration. I fixed these. In the second iteration I added a remembered language, animations that are switched off for visitors who prefer reduced motion, and a favicon declaration. Because the language is now stored in the visitor's browser, I also updated the privacy text in all three languages.
 
-## Remaining limitations
+The most useful lesson came from a real defect. When I opened the site locally, it had no styles and the language buttons did nothing. The console showed three ERR_FILE_NOT_FOUND errors, because the CSS and JavaScript files were not in the css and js folders that index.html expects. I moved the files, reloaded the page, and recorded the failed test and the correction. After that, I checked the deployed site at https://24b031869.freedev.app in Kazakh, Russian and English: the texts, the html lang attribute and the page title. I also ran a console script at 375 px width that confirmed there was no horizontal scrolling, all eight sections were present and no image lacked alt text. Static scripts checked text contrast, the absence of http:// links and that the three translations have identical keys.
 
-## Next improvement
+My testing has limits. I used Chrome and Yandex Browser only, and I did not run Lighthouse or an automated browser test suite. The Kazakh and Russian texts were drafted with AI and reviewed only by me, without an independent proofreader. The site needs JavaScript to switch away from English. It is hosted on a free shared subdomain, so I cannot control speed, notices from the host or DNS delays. The content is also deliberately small: there is no photo, no extracurricular activity and only one project, because I publish only what I can prove and what I am comfortable making public.
 
+The next improvement is to add more verifiable projects (with permission from teammates where needed) and extracurricular activities, ask a native speaker to proofread the Kazakh and Russian texts, and test on a real phone and in Firefox. I would also add a Playwright test for language switching and layout, so that the checks I ran by hand run automatically before every release.

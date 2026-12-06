@@ -60,9 +60,8 @@ FR-12, FR-13, NFR-05, NFR-08, US-09, AC-10, plus fixes for defects found in test
 
 ### What changed after supervision checkpoints
 
-Record here only changes that really happened after a teacher checkpoint. Do not add entries that did not happen.
+No teacher checkpoint feedback is recorded for this project (see `docs/08_checkpoints.md`). The changes between the iterations came from the author's own testing and the AI review:
 
-- After Checkpoint #01 (requirements approval):
-- After Checkpoint #02 (design approval):
-- After Checkpoint #03 (prototype review):
-- After Checkpoint #04 (quality review):
+- After the first local test (T-01): the CSS and JavaScript files were moved into `src/css/` and `src/js/`.
+- After the AI review of the first Bolt.new output (`docs/05_ai_review.md`): the remote `og:image` was removed, the Kazakh wording was restored, the `aria-label` values were translated and the `favicon.ico` request was avoided.
+- Iteration 2 (FR-12, FR-13, NFR-05): the chosen language is remembered, animations respect the reduced-motion setting, and page load time was measured; the privacy text was extended because the language is now stored in the visitor's browser.
