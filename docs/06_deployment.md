@@ -20,16 +20,18 @@ First upload and test of the site: 2026-12-05. Final release date: (add the date
 
 ## Screenshots
 
-In `docs/evidence/`: `t02_ru_deployed.png`, `t04_kk_deployed.png`, `t05_en_deployed.png`, `t03_console_check_375.png`. Add screenshots of the InfinityFree File Manager (`htdocs` with `index.html`, `css/`, `js/`) with account name and credentials hidden.
+In `docs/evidence/`: `t02_ru_deployed.png`, `t04_kk_deployed.png`, `t05_en_deployed.png`, `t03_console_check_375.png`, `t09_menu_375.png`, `t10_keyboard_focus.png`, `t11_network.png`, `t12_language_saved.png`, `t13_performance.png`. Files starting with `local_` and `t01` were made on the local copy before upload.
 
 ## Checks on hosted site
 
 - Language switching in kk, ru and en on the hosted site: T-02 to T-05.
 - 375 px width without horizontal scrolling, all eight sections present and no images without alt: T-06 to T-08.
-- To add after you run them: mobile menu, links (GitHub, mailto), saved language after reload, HTTPS padlock and Network tab check, test with another person.
+- Mobile menu, Education, contact and project links, Privacy in three languages, saved language after reload, keyboard focus, network requests, HTTPS and page load time: T-09 to T-18.
+- Test with another person on a PC in Chrome: T-19.
 
 ## Hosting limitations
 
 - Free plan on a shared subdomain; no custom domain.
 - InfinityFree warns that a new domain can take up to 72 hours to become reachable everywhere because of DNS caching.
-- Add anything else you observe (for example ads, extra scripts or console warnings from the host).
+- The host adds a `?i=N` parameter to the page address after its browser check (visible in the address bar); the Network panel shows no extra scripts or ads from the host.
+- Tested in Chrome and Yandex Browser on desktop only.
