@@ -1,2 +1,3 @@
 Repository: https://github.com/TorezhanMailybay/tsis01-24B031869
-Vibe platform project: https://
+Vibe platform project (Bolt.new): https://bolt.new/p/73459829
+Access to the Bolt.new project: private; an invitation was sent to the instructor by e-mail. The unmodified first output and the exchanges are also saved in the repository (docs/evidence/first_output/ and ai/exchange-02.md).
